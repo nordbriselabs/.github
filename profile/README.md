@@ -30,7 +30,7 @@ Mehr dazu in [`hq`](https://github.com/nordbriselabs/hq).
 ### Mitmachen und Kontakt
 
 Fehler und Wünsche meldest du am besten als Issue im jeweiligen Repo.
-Für alles andere: [hallo@nordbriselabs.de](mailto:hallo@nordbriselabs.de) ·
+Für alles andere: [info@nordbriselabs.de](mailto:info@nordbriselabs.de) ·
 [nordbriselabs.de](https://nordbriselabs.de)
 
 <sub>In English: nordbriselabs is a small, non-commercial lab that builds useful apps and tools in public.</sub>
