@@ -17,6 +17,7 @@ hier auf GitHub, auch das, was nicht geklappt hat.
 | Projekt | Was | Status | Lizenz |
 |---|---|---|---|
 | [**Heimro**](https://github.com/nordbriselabs/heimro) | Digitale Hausakte fürs Smartphone, offline und ohne Konto | in Entwicklung | PolyForm Noncommercial 1.0.0 (Source-available) |
+| [**Open ClubManager**](https://github.com/nordbriselabs/open-clubmanager) | Vereinsverwaltung für den Desktop (Windows, macOS, Linux), ohne Abo und ohne Cloud-Konto | in Entwicklung | AGPL-3.0-or-later |
 
 ### Wie wir arbeiten
 
